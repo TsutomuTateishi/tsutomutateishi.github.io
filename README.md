@@ -1,2 +1,7 @@
 # tsutomutateishi.github.io
-個人用ツールの公開ページ(OAuth同意画面用のホームページ・プライバシーポリシー・利用規約)
+
+OAuth同意画面(Google Auth Platform)用のホームページ・プライバシーポリシー・利用規約を配信する静的サイト。
+
+- ホーム: https://tsutomutateishi.github.io/
+- プライバシーポリシー: https://tsutomutateishi.github.io/privacy.html
+- 利用規約: https://tsutomutateishi.github.io/terms.html

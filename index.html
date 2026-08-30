@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gmail-receipts-auth</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h1>gmail-receipts-auth</h1>
+
+<p>
+Gmail に届く領収書・請求書メールを収集し、会計サービス
+<a href="https://www.freee.co.jp/">freee 会計</a>のファイルボックスへ証憑として保存するための、
+<strong>個人用ツール</strong>です。個人事業主である開発者本人が、自身の確定申告に用いる証憑を
+手作業で集める手間を省く目的で作成しました。
+</p>
+
+<h2>できること</h2>
+
+<ul>
+  <li>Gmail から領収書・請求書のメールを検索し、本文と添付ファイルを読み取る</li>
+  <li>メールの件名・本文から取引先名・発行日・金額を抽出する</li>
+  <li>抽出した内容と添付ファイルを、開発者本人の freee 会計アカウントのファイルボックスへ登録する</li>
+</ul>
+
+<h2>できないこと</h2>
+
+<p>
+Gmail に対しては <code>gmail.readonly</code> スコープのみを要求します。
+メールの送信・削除・ラベルの変更は、権限として与えられていないため実行できません。
+</p>
+
+<h2>利用者</h2>
+
+<p>
+開発者本人のみが利用します。一般に配布・提供しているサービスではありません。
+自宅のサーバー上でコマンドラインから実行します。
+</p>
+
+<h2>お問い合わせ</h2>
+
+<p>
+本アプリケーションについてのお問い合わせは、
+Google の認証(同意)画面に表示されるサポートメールアドレス宛にご連絡ください。
+</p>
+
+<nav>
+  <a href="./privacy.html">プライバシーポリシー</a>
+  <a href="./terms.html">利用規約</a>
+</nav>
+
+</body>
+</html>
